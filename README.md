@@ -11,16 +11,19 @@ Open the installer to install BubbleGum for your Windows account. Existing insta
 
 The redesigned workspace includes compact chat, stream and call views, stream Grid and Focus controls, and Windows GPU glass. Glass can still trail during fast window dragging; Windows snapping remains unavailable with the custom frame.
 
-## Apple silicon Mac preview — 0.1.10
+## Apple silicon Mac
 
-- [Download for Apple silicon Mac](https://github.com/ShayzeBeeb/resonance-releases/releases/download/v1.10.10/BubbleGum-0.1.10-mac-arm64.dmg)
-- [Mac installation notes](https://github.com/ShayzeBeeb/resonance-releases/releases/download/v1.10.10/BubbleGum-0.1.10-Mac-Readme.txt)
+[Download BubbleGum 2.10.0 for Mac](https://github.com/ShayzeBeeb/resonance-releases/releases/download/v2.10.0/BubbleGum-2.10.0-mac-arm64.dmg) · [Installation help](https://github.com/ShayzeBeeb/resonance-releases/releases/download/v2.10.0/BubbleGum-2.10.0-Mac-Readme.txt) · [SHA-256](https://github.com/ShayzeBeeb/resonance-releases/releases/download/v2.10.0/BubbleGum-2.10.0-mac-arm64.dmg.sha256)
 
-The 0.2.0 Mac download will be added after its platform checks finish. Version 0.1.10 remains available meanwhile.
+Requires an Apple silicon Mac with macOS 13 or later. Glass uses native Liquid Glass when available and a translucent backdrop on earlier systems.
 
-Requires an Apple silicon Mac and macOS 13 Ventura or later. Open the DMG and drag BubbleGum to Applications. The app has an ad-hoc signature and is not Apple-notarized; macOS may require app-specific approval for the first launch. Follow the included installation notes and do not disable system-wide security protections.
+1. Quit BubbleGum and any Preview with Command-Q.
+2. Open the disk image, drag BubbleGum to Applications, then open it from Applications.
+3. This build uses an ad hoc signature and hasn’t been notarized by Apple. macOS may block the first launch. Review [Apple’s guidance on opening downloaded apps](https://support.apple.com/en-us/102445) before deciding whether to allow it. Keep system-wide security protections enabled.
 
-The available Mac download passed automated native launch checks on two Apple silicon runners. Physical microphones, cameras, wireless headsets, screen capture and real calls still need device testing. Mac updates are manual in this preview. Native GPU background refraction and the system-wide Shift + right-click gesture are Windows-only.
+Existing public installations keep their profile. Private Preview data stays separate. In 2.10.0, check for updates at sign-in or in **Settings → Updates**. BubbleGum checks GitHub automatically unless you switch this off. You choose when to download. BubbleGum checks the size and SHA-256 of the download and shows the disk image in Finder. Quit the app and drag the new copy to Applications to finish.
+
+<!-- bubblegum-mac-arm64 {"version":"2.10.0","sha256":"9aa7d1627c4dbb8d73f2b75426c2a8f8812e4d148e8bf50ec138433e56fbf2b5","size":132885918,"notes":"BubbleGum for Apple silicon adds native Liquid Glass on supported Macs, smoother panels and Settings, and in-app update checks with verified downloads. Install updates in Finder."} -->
 
 ## About these downloads
 
